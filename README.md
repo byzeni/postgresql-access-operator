@@ -147,12 +147,12 @@ Pulls directly from GHCR -- no `helm repo add` needed.
 ```bash
 # CRDs
 helm install postgresql-access-operator-crds \
-  oci://ghcr.io/zernico/charts/postgresql-access-operator-crds \
+  oci://ghcr.io/byzeni/charts/postgresql-access-operator-crds \
   --version 0.1.3
 
 # Operator
 helm install postgresql-access-operator \
-  oci://ghcr.io/zernico/charts/postgresql-access-operator \
+  oci://ghcr.io/byzeni/charts/postgresql-access-operator \
   --version 0.1.3 \
   --namespace postgresql \
   --create-namespace \
@@ -164,7 +164,7 @@ Requires Helm 3.8+.
 ### Via Helm (classic chart repository)
 
 ```bash
-helm repo add postgresql-access-operator https://zernico.github.io/postgresql-access-operator
+helm repo add postgresql-access-operator https://byzeni.github.io/postgresql-access-operator
 helm repo update
 helm install postgresql-access-operator-crds postgresql-access-operator/postgresql-access-operator-crds
 helm install postgresql-access-operator postgresql-access-operator/postgresql-access-operator \
@@ -177,7 +177,7 @@ helm install postgresql-access-operator postgresql-access-operator/postgresql-ac
 
 ```bash
 make install      # Install CRDs
-make deploy IMG=ghcr.io/zernico/postgresql-access-operator:0.1.3
+make deploy IMG=ghcr.io/byzeni/postgresql-access-operator:0.1.3
 ```
 
 ## Development
@@ -216,8 +216,8 @@ make test
 ### Docker
 
 ```bash
-make docker-build IMG=ghcr.io/zernico/postgresql-access-operator:0.1.3
-make docker-push IMG=ghcr.io/zernico/postgresql-access-operator:0.1.3
+make docker-build IMG=ghcr.io/byzeni/postgresql-access-operator:0.1.3
+make docker-push IMG=ghcr.io/byzeni/postgresql-access-operator:0.1.3
 ```
 
 ## Project structure

@@ -4,7 +4,7 @@
 clusterWide: true
 
 image:
-  repository: ghcr.io/zernico/postgresql-access-operator
+  repository: ghcr.io/byzeni/postgresql-access-operator
   tag: "0.1.3"
   pullPolicy: IfNotPresent
 
